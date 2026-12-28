@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "respontra": { "type": "http", "url": "https://respontra.app/mcp" }
+  }
+}
