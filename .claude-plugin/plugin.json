@@ -1,11 +1,11 @@
 {
   "name": "respontra",
   "description": "Work with your Respontra inbox, customers, content calendar and analytics. Review outgoing replies and posts in Respontra.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Respontra"
   },
   "privacyPolicyUrl": "https://respontra.app/en/privacy",
   "homepage": "https://respontra.app/en/app/connect-agent",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./logo.png"
 }
